@@ -21,9 +21,9 @@ Soon, you'll see the new version fully up and working(i hope) :3
 Just like you see in much of the rust projects out there, we use `cargo`!
 
 ### Structure
-`src/`: where we store project files, mainly code
-`data/`: external data, like icons and stuff
-`scripts/`: directory where the justfiles are stored(helper scripts)
+- `src/`: where we store project files, mainly code
+- `data/`: external data, like icons and stuff
+- `scripts/`: directory where the justfiles are stored(helper scripts)
 ### Cloning
 ```zsh
 git clone git@github.com:retrozinndev/colorshell-rs.git
